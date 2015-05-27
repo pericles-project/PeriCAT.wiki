@@ -5,7 +5,7 @@ PeriCAT currently integrates 15 different information encapsulation techniques f
         * tar
     * Structured Packaging
         * BagIt
-    * Using metadata schemata
+    * Using metadata schemata together with a simple archive format
         * METS SIPs
         * OAI-ORE SIPs
 * Embedding
@@ -21,5 +21,5 @@ PeriCAT currently integrates 15 different information encapsulation techniques f
         * PNG chunk adding
     * Information frames
         * Image-Image frame expanding
-        * Image information embedding
+        * Image information embedding using a steganography frame
         * Text information frame
