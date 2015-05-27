@@ -1,4 +1,4 @@
-PeriCAT can be [WILL BE Nov 2015!] downloaded on GitHub https://github.com/pericles-project/pericat and is an Java application which runs on Linux, OS X and Windows systems. The only requirement is a Java 7 installation. Execute the .jar file with your operating system specific method (Windows: double-click, Linux/OS X: java -jar PeriCAT.jar).
+PeriCAT will be downloadable on this GitHub page in Nov 2015! It is an Java application which runs on Linux, OS X and Windows systems. The only requirement is a Java 7 installation. Execute the .jar file with your operating system specific method (Windows: double-click, Linux/OS X: java -jar PeriCAT.jar).
 
 It follows a short PeriCAT step by step guide.
 1. Start the tool. You will see three main tabs. Open the information encapsulation tab.
