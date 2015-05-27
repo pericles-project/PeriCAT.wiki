@@ -1,1 +1,1 @@
-TODO
+PeriCAT requires a Java 7 installation. The tool itself needs no installation. Just download the .jar file and execute it.
