@@ -10,7 +10,7 @@ Six packages of source code can be found at src/main/java, and corresponding tes
 * **model**: At this package you can find basic data structures for data sets and the user scenario. Furthermore here are classes to construct the bytestream of a payload sequence, including restoration metadata.
 * **view**: Here are all the graphical user interface classes. The GUI class refers to three GUITabs, which contain different GUIPanels.
 * **controller**: The main controller of the application is the “PeriCATController”. This package includes also its builder which is called once at tool start. The other controlling classes take care of more specific controlling tasks, e.g. handling of load and save, encapsulation, decapsulation etc. (Controllers for the decision mechanism are located at an own package.)
-decisionMechanism: This keeps all controlling classes for the decision mechanism.
+* **decisionMechanism**: This keeps all controlling classes for the decision mechanism.
 * **algorithm**: At this package you can find a wrapper class for each integrated IE technique.
 
 ## Integration of new techniques
