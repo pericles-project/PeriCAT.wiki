@@ -1,1 +1,1 @@
-PeriCAT requires a Java 7 installation. The tool itself needs no installation. Just download the .jar file and execute it.
+PeriCAT requires a Java 7 installation. The tool itself needs no installation. Just download either the PeriCAT_1-0-0.tar.gz or PeriCAT_1-0-0.zip file, extract it, and execute the PeriCAT.jar file, located at the PeriCAT directory.
