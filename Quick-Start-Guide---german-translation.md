@@ -1,15 +1,19 @@
 Dies ist die gekürzte und übersetzte Fassung der englischen Schnellstartanleitung zu Lehrzwecken für die Nestor School 2016.
 
+## Installation
+PeriCAT ist ein Java Programm, muss daher nicht installiert werden und läuft auf allen gängigen Betriebssystemen. Es benötigt aber Java 7 (oder höher) welches hier heruntergeladen werden kann: http://www.java.com/download 
+
+Lade die neuste Version von PeriCAT hier runter und extrahiere das ZIP Archiv:
+https://github.com/pericles-project/pericat/releases/latest
+
+Führe die .jar Datei aus (Windows: Doppelklick, Linux/OS X: java -jar PeriCAT.jar).
+
+## Erste Schritte
+Es folgt eie Schritt für Schritt Anleitung für PeriCAT.
 
 
-TODO -- under construction
+TODO --- under construction
 
-
-
-
-PeriCAT is an Java application which runs on Linux, OS X and Windows systems. The only requirement is a Java 7 installation. Execute the .jar file with your operating system specific method (Windows: double-click, Linux/OS X: java -jar PeriCAT.jar).
-
-It follows a short PeriCAT step by step guide.
 
 1.Start the tool. You will see three main tabs. Open the information encapsulation tab.
 
