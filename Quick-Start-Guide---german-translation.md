@@ -11,44 +11,40 @@ Führe die .jar Datei aus (Windows: Doppelklick, Linux/OS X: java -jar PeriCAT.j
 ## Erste Schritte
 Es folgt eie Schritt für Schritt Anleitung für PeriCAT.
 
+1.Starte PeriCAT. Die Benutzeroberfläche ist unterteilt in drei Registerkarten ("Tabs"). Öffne den Tab zum verkapseln von Informationen ("Information Encapsulation")
 
-TODO --- under construction
-
-
-1.Start the tool. You will see three main tabs. Open the information encapsulation tab.
-
-2.Decide which are the carrier and which are the payload files; In most cases the carrier consists of the “DO” files, and the payload encompasses all metadata. Add the files to the tool.
+2.Lade zwei Datein hoch: Eine Trägerdatei ("carrier") und eine Nutzlastdatei ("payload"). In vielen Fällen entspricht die Trägerdatei dem digitalen Objekt und die Nutzlastdateien den Metadaten.
 
 ![PeriCAT screenshot datasets](https://github.com/pericles-project/PeriCAT/blob/master/images/PeriCAT_screenshot_datasets.png)
 
-3.Switch to the scenario tab: (Using the scenario tab is optional and can be skipped, if you know which algorithm do you want to use)
+3. Wechsel Sie zu dem Szenario-Tab: (Dieser Schritt kann übersprungen werden, wenn bekannt ist welcher Algorithmus verwendet werden soll.)
 
-   a. Create a new profile. Enter a profile name and add a meaningful description.
+   a. Erstell ein neues Profil mit einem Namen und einer aussagekräftigen Beschreibung.
 
-   b. Complete the user scenario questionnaire. Exclude criteria which are not relevant for your scenario. Read the tooltips for a further description of a criterion. Adjust the sliders to weight the criteria. Observe high score changes while you adjust the sliders.
+   b. Füllen Sie den Szenariofrageboten aus. Kriterien die nicht für ihr Szenario relevant sind können aus dem Fragebogen ausgeschlossen werden. Für eine genauere Beschreibung eines Kriteriums können sie mit der Maus über dessen Namen fahren, um eine Kurzinformation angezeigt zu bekommen. Stellen Sie die Schieberegler ein um die Kriterien zu gewichten. Beobachten Sie dabei die Bestenliste, die sich automatisch beim Ändern der Gewichtungen anpasst.
 
-   c. Save your scenario. Investigate the high score, especially the IE techniques with the lowest distance to your scenario. Choose one of the suggested techniques, and click the “use this technique” button. The tool will switch back to the encapsulation tab.
+   c. Speichern Sie ihr Szenario. Schauen Sie sich die Bestenliste an. Die Informationsverkapselungsalgorithmen mit der geringsten Distanz zu ihrem Szenario sind diejenigen die am besten auf ihr Szenario passen. Wählen Sie einen der empfohlenen Algorithmen aus und klicken Sie auf den "use this technique" Knopf, um diesen Algorithmus zu verwenden. Das Tool wird zum Informationsverkapselungstab wechseln.
 
 ![PeriCAT screenshot datasets](https://github.com/pericles-project/PeriCAT/blob/master/images/PeriCAT_screenshot_highscore.png)
 
-4.Your chosen IE technique is preselected. If it is displayed in red, it can’t be used for the dataset. Consider to choose another algorithm.
+4. Ihr ausgewählter Algorithmus ist in der Liste vorausgewählt. Wenn dieser rot ist kann er aus technischen Gründen nicht für die hochgeladenen Dateien verwendet werden. Überlegen Sie dann einen anderen Algorithmus zu verweden.
 
-5.If the IE technique has configuration options, a configuration interface will be shown. Configure the algorithm, if necessary. 
+5. Wenn der Informationsverkapselungsalgorithmus Konfigurationsoptionen hat wird eine Konfigurationsoberfläche angezeigt. Konfigurieren Sie den Algorithmus, wenn gewünscht.
 
-6.Be sure that the encapsulation option “Use selected algorithm” is selected.
+6. Stellen Sie sicher dass die Option "Use selected algorithm" ausgewählt ist, um den ausgewählten Algorithmus zu verwenden.
 
-7.Press the encapsulate button. The results will be shown in an output panel at the bottom of the encapsulation tab.
+7. Drücken Sie den verkapselungsknopf. Das Resultat wird unten in der Informationsverkapselungsregisterkarte im Ausgabebereich angezeigt.
 
 ![PeriCAT screenshot encapsulation](https://github.com/pericles-project/PeriCAT/blob/master/images/PeriCAT_screenshot_encapsulation.png)
 
-8.For decapsulation switch to the decapsulation tab. Your encapsulated information are shown here as option to be decapsulated. If the tool was closed, you have to add the file manually with the add button. Select them. 
+8. Um verkapselte Informationen wieder zu entkapseln können sie zu der Informationsentkapselungsregisterkarte wechseln. Die verkapselten Informationen werden hier als Optionen für eine Entkapselung angezeigt. Wenn das Tool nach der Verkapselung geschlossen wurde müssen die verkapselten Informationen manuell hinzugefügt werden. Dies kann mit dem "add"-Knopf durchgeführt werden. Selektieren Sie diese Informationen.
 
-9.Select the algorithm, which you used for encapsulation. This will save a lot of time, which the tool would need to guess the used algorithm.
+9. Selektieren sie den Algorithmus der für die Verkapselung verwendet wurde. Dies wird viel Zeit sparen, die das Tool sonst benötigen würde um herauszufinden welcher Algorithmus verwendet wurde.
 
-10.Press the decapsulation button. The original files should be shown at the output panel of the Decapsulation tab.
+10. Drücken Sie den Entkapselungsknopf ("decapsulation"). Die originalen Datein werden nach der Entkapselung im Ausgabebereich angezeigt. Dies kann etwas dauern.
 
-11.Select one of the output files, to get some further information.
+11. Wählen Sie eine der entkapselten Dateien aus um Zusatzinformationen z.B. über den Entkapselungsvorgang zu bekommen.
 
 ![PeriCAT screenshot decapsulation](https://github.com/pericles-project/PeriCAT/blob/master/images/PeriCAT_screenshot_decapsulation.png)
 
-12.Close the tool. This is the end of the tutorial.
+12. Schließen Sie das Programm. Dies ist das Ende des Tutorials.
