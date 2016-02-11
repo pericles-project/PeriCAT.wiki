@@ -19,7 +19,7 @@ Es folgt eie Schritt für Schritt Anleitung für PeriCAT.
 
 3. Wechsel Sie zu dem Szenario-Tab: (Dieser Schritt kann übersprungen werden, wenn bekannt ist welcher Algorithmus verwendet werden soll.)
 
-   a. Erstelln Sie ein neues Profil mit einem Namen und einer aussagekräftigen Beschreibung.
+   a. Erstelln Sie ein neues Szenario mit einem Namen und einer aussagekräftigen Beschreibung.
 
    b. Füllen Sie den Szenariofrageboten aus. Kriterien die nicht für ihr Szenario relevant sind können aus dem Fragebogen ausgeschlossen werden (rotes X). Für eine genauere Beschreibung eines Kriteriums können sie mit der Maus über dessen Namen fahren, um eine Kurzbeschreibung angezeigt zu bekommen. Stellen Sie die Schieberegler ein um die Kriterien zu gewichten. Beobachten Sie dabei die Highscore, die sich automatisch beim Ändern der Gewichtungen anpasst.
 
