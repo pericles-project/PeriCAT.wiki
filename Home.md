@@ -5,9 +5,9 @@ Furthermore PeriCAT provides a mechanism to capture the scenario of the user, an
 
 # Documentation 
 
-*  [Installation] (https://github.com/pericles-project/PeriCAT/wiki/Installation)
-*  [Quick Start Guide] (https://github.com/pericles-project/PeriCAT/wiki/Quick-Start-Guide)
-*  [Information Encapsulation Techniques] (https://github.com/pericles-project/PeriCAT/wiki/Integrated-Techniques)
-*  [Decision Mechanism] (https://github.com/pericles-project/PeriCAT/wiki/About-PeriCAT%27s-Decision-Mechanism)
-*  [Sheer Curation] (https://github.com/pericles-project/PeriCAT/wiki/Sheer-Curation-with-PET-and-PeriCAT)
-*  [Developer Guide] (https://github.com/pericles-project/PeriCAT/wiki/Developer-Guide)
+*  [Installation](https://github.com/pericles-project/PeriCAT/wiki/Installation)
+*  [Quick Start Guide](https://github.com/pericles-project/PeriCAT/wiki/Quick-Start-Guide)
+*  [Information Encapsulation Techniques](https://github.com/pericles-project/PeriCAT/wiki/Integrated-Techniques)
+*  [Decision Mechanism](https://github.com/pericles-project/PeriCAT/wiki/About-PeriCAT%27s-Decision-Mechanism)
+*  [Sheer Curation](https://github.com/pericles-project/PeriCAT/wiki/Sheer-Curation-with-PET-and-PeriCAT)
+*  [Developer Guide](https://github.com/pericles-project/PeriCAT/wiki/Developer-Guide)
